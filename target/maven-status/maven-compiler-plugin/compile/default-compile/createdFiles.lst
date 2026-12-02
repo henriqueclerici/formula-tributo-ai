@@ -1,0 +1,4 @@
+com/luiz/rag/VectorStoreConfig.class
+com/luiz/rag/RagConsole.class
+com/luiz/rag/IngestaoManual.class
+com/luiz/rag/NfeRagApplication.class
